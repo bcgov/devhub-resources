@@ -22,12 +22,12 @@ This page is the main source of guidance for using AI coding tools safely in B.C
 !!! note "Understand what is mandatory"
     This guidance includes hard controls, policy requirements and recommended practices and the text identifies each type. B.C. government-managed environments enforce hard controls. For example, Bypass Approvals and Autopilot are disabled (see [Permission defaults](ai-tooling-security/permissions.md)). 
     
-    You must follow policy requirements even when no technical control enforces them. For example, you may only use AI tools with information classified as Protected A or lower. Recommended practices are strong defaults that you can apply to your repositories, credentials and workstation. If you are unsure, choose the stricter option.
+    You must follow policy requirements even when no technical control enforces them. For example, you may only use AI tools with information classified as Protected B or lower. Recommended practices are strong defaults that you can apply to your repositories, credentials and workstation. If you are unsure, choose the stricter option.
 
 ### What is approved today
 
 - **Approved coding assistant**: GitHub Copilot, for developers. Other Copilot-branded products, preview features, models and third-party extensions are not automatically approved
-- **Approved information classification**: Up to and including Protected A. Do not put Protected B or higher information (citizen personal information, health or financial records, production data, credentials, or unpublished vulnerability details) into any AI tool. See the [B.C. Information Security Classification](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security/information-security-classification) standards
+- **Approved information classification**: Up to and including Protected B. Do not put Protected C or higher information (citizen personal information, health or financial records, production data, credentials, or unpublished vulnerability details) into any AI tool. See the [B.C. Information Security Classification](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security/information-security-classification) standards
 
 Coding agents can do more than provide autocomplete suggestions. Depending on their configuration they can read repositories, edit files, run terminal commands, access networks, call external tools and act through authenticated command-line clients. 
 
